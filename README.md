@@ -48,13 +48,49 @@ CiviGo is a modern civic engagement platform designed to bridge the gap between 
    cd backend
    python -m venv venv
    venv\Scripts\activate
-   pip install -r requirements.txt
-   python manage.py runserver
+### Deployment Process (Firebase Hosting)
+
+The frontend is fully configured for easy deployment to Firebase Hosting.
+
+1. **Install Firebase CLI**
+   ```bash
+   npm install -g firebase-tools
    ```
 
+2. **Login to Firebase**
+   ```bash
+   firebase login
+   ```
+
+3. **Build & Deploy**
+   ```bash
+   cd frontend
+   npm run build
+   npx firebase-tools deploy --only hosting
+   ```
+   *Your live app will be accessible at: https://civicgo-cdd73-22dae.web.app*
+
 ## 📸 Screenshots
-![Dashboard](docs/images/dashboard.png)
-![Login](docs/images/login.png)
+
+**Landing Page**
+<br>
+<img src="docs/images/landing_page.png" width="800">
+
+**Citizen Dashboard**
+<br>
+<img src="docs/images/dashboard_citizen.png" width="800">
+
+**Reporting a Civic Issue**
+<br>
+<img src="docs/images/report_issue.png" width="800">
+
+**Administrator Analytics Dashboard**
+<br>
+<img src="docs/images/dashboard_admin.png" width="800">
+
+**Officer Dashboard**
+<br>
+<img src="docs/images/dashboard_officer.png" width="800">
 
 ## 📄 License
 This project is licensed under the MIT License.
