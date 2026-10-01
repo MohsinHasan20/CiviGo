@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "site": "civicgo-cdd73-22dae",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
