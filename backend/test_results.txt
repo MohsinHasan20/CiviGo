@@ -1,0 +1,17 @@
+Testing /api/auth/register...
+Status: 201
+Response: {"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzkwNjczMDY5LCJpYXQiOjE3OTA1ODY2NjksImp0aSI6IjFjZjFiODEyZDlkYzRjZTY4ZDg3ODRkN2VlZGI2NTM4Iiwic3ViIjoiMSIsInJvbGUiOiJDSVRJWkVOIn0.aPxLsEcpDO9LELHH-Z36aYlADbHILCMmc5wcipzUfvI","user":{"id":1,"role":"CITIZEN","full_name":"Jane Doe","email":"jane@example.com","phone":"1234567890","ward":null,"address":null,"pincode":null,"designation":null,"departmentName":null,"active":true,"createdAt":"2026-09-28T09:11:08.948155Z"}}
+
+Testing /api/auth/login...
+Status: 200
+Response: {"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzkwNjczMDcwLCJpYXQiOjE3OTA1ODY2NzAsImp0aSI6IjllZjViMmE2ZjI4MjQ0ODE5ZWNlNWRlMmVhZmE2OTQ0Iiwic3ViIjoiMSIsInJvbGUiOiJDSVRJWkVOIn0.TvmHT-1PSkS387to7ORJ-sOnCNgP_ID3xLnecdmL6r4","user":{"id":1,"role":"CITIZEN","full_name":"Jane Doe","email":"jane@example.com","phone":"1234567890","ward":null,"address":null,"pincode":null,"designation":null,"departmentName":null,"active":true,"createdAt":"2026-09-28T09:11:08.948155Z"}}
+
+Testing /api/auth/me...
+Status: 200
+Response: {"id":1,"role":"CITIZEN","full_name":"Jane Doe","email":"jane@example.com","phone":"1234567890","ward":null,"address":null,"pincode":null,"designation":null,"departmentName":null,"active":true,"createdAt":"2026-09-28T09:11:08.948155Z"}
+
+Testing /api/complaints...
+Status: 200
+Response: []
+
+Finished testing.
